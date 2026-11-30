@@ -7,7 +7,7 @@ Trutina (Latin for the balance a merchant weighs on) puts a finished song next t
 ## Quick start
 
 - **As a plugin:** put Trutina on the master of GarageBand, Logic, AUM, Loopy Pro, Cubasis or any AUv3 host. Tap **Add** to load a reference from Files. Tap **MIX / REF** to switch.
-- **Standalone:** press **Play**. A demo mix plays and a demo master is already loaded, so you can try matching straight away. Choose **MIX** to use your microphone or one of your own songs as the mix.
+- **Standalone:** tap **Add** to load a reference from Files, then **Open My Mix** to load your own song as the mix (or choose **Microphone** under **MIX**).
 - **Matching:** **Ref to Mix** plays the reference at your mix's loudness. **To Target** brings both to −14, −16, −18 or −23 LUFS. **Off** compares raw levels. **Ref Trim** nudges the reference by hand.
 - **Meters:** short term (big number), integrated, momentary, true peak, the gain Trutina applies, and what you hear. The dot shows stereo correlation.
 - **Spectrum:** your mix in black, the reference in orange. The strip below shows where the reference has more or less than your mix once the level difference is taken out.
